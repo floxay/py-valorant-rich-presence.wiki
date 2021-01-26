@@ -73,7 +73,7 @@ Why am I saying that it's relatively easy to work with?\
 Well, there is _no official documentation_ to it at all plus some things just does not make sense (at least to me)...
 
 Below you can see what you get if you decode and load that data into a dict, and values I've encountered so far ([?] means that I'm unsure if it is still used or not);
-```json
+```txt
 {
     "isValid": bool
     "sessionLoopState": "MENUS", "PREGAME", "INGAME"
