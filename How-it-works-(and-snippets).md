@@ -116,4 +116,4 @@ I went with the nice 'if tree' solution, setting everything in a dict, then a ni
 
 Additionnaly you can get further information about the agent select and match (current agent, mode etc..) using endpoints like: `https://glz-{shard}-1.{region}.a.pvp.net/pregame/v1/players/{PUUID}` and `https://glz-{shard}-1.{region}.a.pvp.net/pregame/v1/matches/{matchID}` but these require different headers and auth so I'm not using these.
 
-PS: You can make a GET request to `https://127.0.0.1:{port}/help` and receive all available events, functions and types. I have uploaded the response to the repo, you can find it under `/help`
+PS: You can make a GET request to `https://127.0.0.1:{port}/help` and receive all available events, functions and types. I have uploaded the response to the repo, you can find it as `help.json`
